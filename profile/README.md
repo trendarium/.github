@@ -1,12 +1,11 @@
 # Trendarium
 
-[Trendarium](https://trendarium.com/) shows what people are searching for right now in games, tech and AI, and explains why.
-We watch Google Trends over the last 24 hours and 7 days, pick the topics that are moving, and publish short pages with
-named sources and the date each fact was checked.
+Trendarium follows Google Trends to see what people are searching for in games, tech, AI and shopping. Our guides answer questions behind those searches, such as how much the same AI subscription costs in different countries. We link to our sources and show when we checked them.
 
-- English: https://trendarium.com/
-- Polski: https://trendarium.com/pl/
-- How we work: [editorial standards](https://trendarium.com/editorial-standards/) and [corrections policy](https://trendarium.com/corrections-policy/)
-- Contact: [trendarium.com/contact](https://trendarium.com/contact/)
+[Explore the latest trends](https://trendarium.com/#trending) · [Czytaj po polsku](https://trendarium.com/pl/)
 
-Open data we publish will live in this organization, with a method note, a read date on every row and a CC BY 4.0 license.
+## Open data
+
+Our [AI subscription price comparison](https://trendarium.com/ai-subscription-prices/) covers monthly plans across 27 Apple App Store storefronts. The [downloadable CSV](https://trendarium.com/wp-content/uploads/trendarium/data/ai-subscription-prices.csv) includes prices in local currency and US dollars, the date of each check and a source link. The data is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit Trendarium and link to the comparison when reusing it.
+
+[Editorial standards](https://trendarium.com/editorial-standards/) · [Corrections policy](https://trendarium.com/corrections-policy/) · [Contact](https://trendarium.com/contact/)
